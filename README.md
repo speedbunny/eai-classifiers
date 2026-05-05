@@ -94,6 +94,15 @@ docker build -t my-classifier .
 docker run -p 8000:8000 my-classifier
 ```
 
+### 📦 Model Files
+**Note**: Large model files (`model.safetensors`, 516MB each) are not included in this repository due to GitHub size limits. 
+
+**To get model files:**
+- **Recommended**: Use the pre-built Docker containers from Docker Hub (models included)
+- **Alternative**: Download models from trained classifiers or retrain using the provided scripts
+
+The Destroyer of Gods classifier works without large model files (pure regex).
+
 ### Test Any Classifier
 ```bash
 curl -X POST http://localhost:8000/classify \
