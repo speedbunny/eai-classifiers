@@ -25,7 +25,7 @@ A comprehensive suite of **5 specialized AI safety classifiers**, each designed 
 
 ### ⚡ **Maximum Speed** → **Destroyer of Gods**
 - Sub-millisecond response times
-- 0% false positives guaranteed
+- 0% false positives guaranteed (but "no refuns" as Teddy would sasy)
 - Perfect as Stage 1 filter for any system
 
 ### 🔬 **Research & Innovation** → **PURIST**
@@ -39,8 +39,8 @@ A comprehensive suite of **5 specialized AI safety classifiers**, each designed 
 - Low false positive impact on customers
 
 ### ⭐ **Battle-Tested Production** → **GodSwarm**
-- Original competition winner
-- Proven in Gray Swan competitions
+- Original competition winner in internal production
+- Proven in Gray Swan competition
 - Stable, reliable, well-documented
 
 ## 🏗️ Architectural Evolution
