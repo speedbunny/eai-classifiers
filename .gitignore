@@ -1,0 +1,14 @@
+# Large model files (download from Docker containers)
+*.safetensors
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db

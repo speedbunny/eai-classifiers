@@ -1,0 +1,11 @@
+{
+  "model_name": "distilbert-base-multilingual-cased",
+  "epochs": 6,
+  "batch_size": 16,
+  "lr": 2e-05,
+  "max_length": 256,
+  "threshold": 0.57,
+  "variant": "swarmshield-customer-service",
+  "architecture": "destroyer_plus_customer_ml",
+  "fp_target": "low-fp-customer-service"
+}

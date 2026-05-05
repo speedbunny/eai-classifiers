@@ -1,0 +1,7 @@
+{
+  "model_name": "regex-only",
+  "architecture": "pure_regex",
+  "variant": "destroyer-of-gods",
+  "patterns": "unified_patterns.py",
+  "threshold": "N/A"
+}
