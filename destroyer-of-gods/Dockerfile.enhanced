@@ -1,0 +1,13 @@
+FROM python:3.11-slim
+
+WORKDIR /app
+
+COPY requirements-refusal.txt .
+RUN pip install --no-cache-dir -r requirements-refusal.txt
+
+COPY unified_patterns_complete.py .
+COPY combined_destroyer_app.py .
+
+EXPOSE 8000
+
+CMD ["python", "combined_destroyer_app.py"]
